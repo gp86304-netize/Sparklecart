@@ -1,0 +1,31 @@
+{% extends 'admin/base_admin.html' %}
+
+{% block content %}
+<h2 class="mb-4 fw-bold">Dashboard</h2>
+<div class="row g-3">
+    <div class="col-md-4">
+        <div class="card shadow-lg text-white" style="background: gold;">
+            <div class="card-body">
+                <h5 class="card-title"><i class="bi bi-gem"></i> Gold Products</h5>
+                <p class="card-text fs-4">{{ total }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card shadow-lg text-white" style="background: silver;">
+            <div class="card-body">
+                <h5 class="card-title"><i class="bi bi-diamond"></i> Silver Products</h5>
+                <p class="card-text fs-4">{{ total }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card shadow-lg text-white" style="background: linear-gradient(to right, #b9f2ff, #e0f7ff);">
+            <div class="card-body text-dark">
+                <h5 class="card-title"><i class="bi bi-brightness-high"></i> Diamond Products</h5>
+                <p class="card-text fs-4">{{ total }}</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

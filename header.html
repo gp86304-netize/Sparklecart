@@ -1,0 +1,47 @@
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color:#ffb3d9; padding:0.5rem 1rem;">
+    <div class="container d-flex justify-content-between align-items-center">
+
+        <!-- Brand -->
+        <a class="navbar-brand fw-bold fs-4" href="/">SparkleCart 💗</a>
+
+        <!-- Links -->
+        <div class="d-flex align-items-center">
+            <a class="nav-link mx-2" href="/">Home</a>
+            <a class="nav-link mx-2" href="/products">Products</a>
+            <a class="nav-link mx-2" href="/about">About</a>
+            <a class="nav-link mx-2" href="/contact">Contact</a>
+        </div>
+
+        <!-- User Buttons -->
+        <div class="d-flex align-items-center">
+            {% if session.get('user') %}
+                <span class="me-2">Hello, {{ session['user'] }}</span>
+                <a href="/logout" class="btn btn-pink btn-sm">Logout</a>
+            {% else %}
+             <!--   <a href="/login" class="btn btn-outline-dark btn-sm me-2">Login</a>-->
+                <a href="/register" class="btn btn-pink btn-sm">Signup</a>
+            {% endif %}
+        </div>
+
+    </div>
+</nav>
+
+<style>
+.navbar .nav-link {
+    color: #3d003d;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.navbar .nav-link:hover {
+    color: #ff3399;
+}
+.btn-pink {
+    background-color: #ff66b3;
+    color: white;
+    border: none;
+    transition:0.3s;
+}
+.btn-pink:hover {
+    background-color: #ff3399;
+}
+</style>
